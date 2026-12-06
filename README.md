@@ -1,5 +1,8 @@
 # MultiplayerMaps
 
+**Independent Modded BAR deployment:** See the [operator handover and linked component repositories](https://github.com/RandomGuyJunior/DevelopmentEnvironment/blob/main/HANDOVER.md) for installation order, portability requirements and known limitations.
+
+
 Map archive registry and automated deployment for RandomGuyJunior's independent Modded BAR server.
 
 Maps are served from `https://moddedbar.duckdns.org/maps.json`. The server indexes installed map archives and exposes Spring-name lookup at `/find?category=map&springname=...`. The **internal Spring map name** may differ from the archive filename or registry display name.
